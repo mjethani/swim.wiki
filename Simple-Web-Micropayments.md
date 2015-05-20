@@ -66,6 +66,6 @@ Other networks/currencies may have their own scheme. e.g. Ripple has a 256-bit `
 
 ## How to help
 
-You can send me your comments at manish.jethani+swim@gmail.com.
+You can send me your comments at manish.jethani@gmail.com.
 
 If you run into any bugs in the reference implementation, please report them on the project's [Issues page](https://github.com/mjethani/swim/issues).
